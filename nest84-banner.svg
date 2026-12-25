@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="254" viewBox="0 0 1040 254" role="img" aria-labelledby="title desc">
+  <title id="title">NEST84 — Open Source Workshop</title>
+  <desc id="desc">Black and gold maker banner with a geometric honeycomb motif.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#16191f"/><stop offset="1" stop-color="#090b0f"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffe17a"/><stop offset="1" stop-color="#b58a00"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1038" height="252" rx="14" fill="url(#bg)" stroke="#d4aa32" stroke-opacity=".65"/>
+  <rect x="2" y="2" width="1036" height="250" rx="13" fill="url(#grid)"/>
+  <rect x="38" y="40" width="4" height="174" rx="2" fill="#e6b800"/>
+  <g transform="translate(740 18)" fill="none" stroke="#e6b800" stroke-width="1.5">
+    <path d="M92 0l44 25v50l-44 25-44-25V25Z" opacity=".22"/>
+    <path d="M180 0l44 25v50l-44 25-44-25V25Z" opacity=".45"/>
+    <path d="M136 75l44 25v50l-44 25-44-25v-50Z" fill="#e6b800" fill-opacity=".08" opacity=".85"/>
+    <path d="M224 75l44 25v50l-44 25-44-25v-50Z" opacity=".25"/>
+    <path d="M92 150l44 25v50l-44 25-44-25v-50Z" opacity=".18"/>
+    <path d="M180 150l44 25v50l-44 25-44-25v-50Z" opacity=".4"/>
+    <path d="M48 75l44 25v50l-44 25-44-25v-50Z" opacity=".12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="66" fill="#e6b800" font-size="15" font-weight="700" letter-spacing="4">OPEN SOURCE WORKSHOP</text>
+    <text x="57" y="147" fill="url(#gold)" font-size="83" font-weight="800" letter-spacing="3">NEST84</text>
+    <text x="64" y="183" fill="#f2f2f2" font-size="23" font-weight="600">Ideen bauen. Technik leben.</text>
+    <text x="64" y="215" fill="#aeb4bf" font-size="15" letter-spacing="1">LOCAL AI  /  ESP32  /  RASPBERRY PI  /  3D PRINTING</text>
+  </g>
+</svg>
