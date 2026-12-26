@@ -22,10 +22,14 @@ I'm Sascha, a hobby developer and hands-on maker. NEST84 is my workshop for buil
 | [Voice Satellite](https://github.com/SaschaSch1984/nest84-voice-satellite) | DIY Raspberry Pi voice satellite with push-to-talk and optional local AI. | v0.1.0 pre-release |
 | [Yuki Benchmark](https://github.com/SaschaSch1984/nest84-yuki-benchmark) | Reproducible Ollama benchmark with German tasks, latency, throughput and resource reports. | v1.1.0 pre-release |
 | [BirdCam](https://github.com/SaschaSch1984/nest84-birdcam) | Local ESP32-CAM birdhouse camera with JPEG snapshots and optional PIR. | Firmware prototype; hardware validation pending |
-| [Heimweg](https://github.com/SaschaSch1984/nest84-heimweg) | Original isekai role-playing game built with Godot. | v0.6.5 source; headless tests passed |
-| [Falkenwacht](https://github.com/SaschaSch1984/nest84-falkenwacht) | Original fantasy defense game with the Rosentor project. | v6.0 source; headless tests passed |
+| [Heimweg](https://github.com/SaschaSch1984/nest84-heimweg) | Original isekai role-playing game built with Godot. | [v0.6.5 pre-release](https://github.com/SaschaSch1984/nest84-heimweg/releases/tag/v0.6.5); headless checks passed |
+| [Falkenwacht](https://github.com/SaschaSch1984/nest84-falkenwacht) | Original fantasy defense game with the Rosentor project. | [v6.0.0 pre-release](https://github.com/SaschaSch1984/nest84-falkenwacht/releases/tag/v6.0.0); headless checks passed |
 
 Each repository contains its own setup instructions, system or hardware requirements and license. These are early-stage projects: real hardware and gameplay tests, as well as feedback, matter more than version numbers.
+
+## Development and quality
+
+All five projects now include a public roadmap and automated checks. The Godot games have additional Windows/Linux desktop build workflows for tagged releases. Automated checks do not replace playtesting or hardware validation.
 
 ## From the workshop
 
