@@ -19,21 +19,24 @@ I'm Sascha, a hobby developer and hands-on maker. NEST84 is my workshop for buil
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [Voice Satellite](https://github.com/SaschaSch1984/nest84-voice-satellite) | DIY Raspberry Pi voice satellite with push-to-talk and optional local AI. | v0.1.0 pre-release |
+| [Voice Satellite](https://github.com/SaschaSch1984/nest84-voice-satellite) | DIY Raspberry Pi voice satellite with push-to-talk and optional local AI. | v0.2.0 hardware-test software preview |
 | [Yuki Benchmark](https://github.com/SaschaSch1984/nest84-yuki-benchmark) | Reproducible Ollama benchmark with German tasks, latency, throughput and resource reports. | v1.1.0 pre-release |
 | [BirdCam](https://github.com/SaschaSch1984/nest84-birdcam) | Local ESP32-CAM birdhouse camera with JPEG snapshots and optional PIR. | Firmware prototype; hardware validation pending |
-| [Heimweg](https://github.com/SaschaSch1984/nest84-heimweg) | Original isekai role-playing game built with Godot. | [v0.6.5 pre-release](https://github.com/SaschaSch1984/nest84-heimweg/releases/tag/v0.6.5); headless checks passed |
+| [Heimweg](https://github.com/SaschaSch1984/nest84-heimweg) | Original isekai role-playing game built with Godot. | [Desktop alpha v0.8.10](https://github.com/SaschaSch1984/nest84-heimweg/releases/tag/v0.8.10); source preview v0.8.16 |
 | [Falkenwacht](https://github.com/SaschaSch1984/nest84-falkenwacht) | Original fantasy defense game with the Rosentor project. | [v6.0.0 pre-release](https://github.com/SaschaSch1984/nest84-falkenwacht/releases/tag/v6.0.0); headless checks passed |
+| [NPC Maker](https://github.com/SaschaSch1984/nest84-npc-maker) | Offline character generation, individual NPC routines and an interactive Godot workshop. | v0.6.1 RC1; open-source preview |
+| [Steinwechsel](https://github.com/SaschaSch1984/nest84-steinwechsel) | Godot toolkit for repeatable dungeon layouts, room graphs and controlled layout changes. | v0.9 source preview |
+| [DigitalTacho](https://github.com/SaschaSch1984/nest84-digitaltacho) | Android GPS speedometer, local ride journal and export. | v0.4.9 source preview |
 
 Each repository contains its own setup instructions, system or hardware requirements and license. These are early-stage projects: real hardware and gameplay tests, as well as feedback, matter more than version numbers.
 
 ## Development and quality
 
-All five projects now include a public roadmap and automated checks. The Godot games have additional Windows/Linux desktop build workflows for tagged releases. Automated checks do not replace playtesting or hardware validation.
+The original five projects include public roadmaps and automated checks. The Godot games have additional Windows/Linux desktop build workflows for tagged releases; the newer projects document their own test procedures and limitations. Automated checks do not replace playtesting or hardware validation.
 
 ## From the workshop
 
-Other NEST84 projects include an Android GPS speedometer, an ESP32 digital motorcycle cockpit, NestCube and Matrix Clock, as well as custom 3D-printed workshop accessories. More details are on [the project overview](https://nest84.de/index.php?page=projects). These are not represented as public source-code releases here yet.
+Other NEST84 projects include an ESP32 digital motorcycle cockpit, NestCube and Matrix Clock, as well as custom 3D-printed workshop accessories. More details are on [the project overview](https://nest84.de/index.php?page=projects). These are not represented as public source-code releases here yet.
 
 ## Build with me
 
